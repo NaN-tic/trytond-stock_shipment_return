@@ -77,3 +77,11 @@ msgstr "Cancel·la"
 msgctxt "wizard_button:stock.shipment.out.return_shipment,start,return_:"
 msgid "Return"
 msgstr "Retorna"
+
+msgctxt "model:stock.shipment.in.return_shipment.start,string:"
+msgid "Stock Shipment In Return Shipment Start"
+msgstr "Inici de la devolució de l'albarà de proveïdor"
+
+msgctxt "model:stock.shipment.out.return_shipment.start,string:"
+msgid "Stock Shipment Out Return Shipment Start"
+msgstr "Inici de la devolució de l'albarà de client"
